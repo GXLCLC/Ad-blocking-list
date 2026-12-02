@@ -1008,4 +1008,20 @@
 @@||stun.l.google.com^
 ！！！Google Cloud Storage 对象存储，文件资源存取
 @@||storage.googleapis.com^
-@@||events.mapbox.com^$important
+!oppo新闻
+@@||news.heytapdownload.com^$important
+！微信内置HTTPDNS加速解析调度
+||aedns.weixin.qq.com^
+！！！字节跳动SDK设备信息、身份校验接口
+@@||is.snssdk.com^$important
+！！！LiteMob广告SDK，广告请求、曝光转化追踪接口
+||sdk.litemob.vip^
+||buluken.com^$important
+！！！灵聚广告lingjuad广告素材创意资源拉取域名
+||lingjuad.com^
+！！！广州百硕科技，购买转化SDK接口
+||sdk.buy.bytesus.com^
+！！！腾讯RDelivery远程配置、AB实验灰度下发
+||rdelivery.qq.com^
+！！！北京云枫祥泰信息科技，广告/归因统计域名
+||oppass.cn^
