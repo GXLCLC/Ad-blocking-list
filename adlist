@@ -217,7 +217,6 @@
 @@||p3-item.ecombdimg.com^
 @@||p3.ecombdimg.com^
 @@||p26-item.ecombdimg.com^
-@@||bytedance.com^
 ||mssdk.bytedance.com^$important
 !酷狗音乐
 ||nbcollect.kugou.com^
@@ -1023,3 +1022,8 @@
 ||rdelivery.qq.com^
 ！！！北京云枫祥泰信息科技，广告/归因统计域名
 ||oppass.cn^
+！快手电商（成都快购）电商资源节点，商品/商家文档静态资源
+@@||p4-ec.ecukwai.com^
+@@||p5-ec.ecukwai.com^
+! 字节跳动埋点
+||moment.bytedance.com^
