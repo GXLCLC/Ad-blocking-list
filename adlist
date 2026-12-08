@@ -503,7 +503,6 @@
 @@||www.lifekline.cn^
 !OPPO/真我手机天气系统下发配置域名
 @@||cloudconf-app-cn.heytapmobi.com^
-@@||obus-cn.dc.heytapmobi.com^
 !拦截埋点统计
 ||tobapplog.ctobsnssdk.com^
 @@||heytapmobi.com^
@@ -841,8 +840,6 @@
 @@||api3-normal-c-lf.amemv.com^
 ！欢太商店应用安装包下载CDN节点
 @@||jits5.heytapdownload.com^
-！欢太OBUS系统设备网关接口
-@@||obus-cn.dc.heytapmobi.com^$important
 ！ColorOS系统长连接网关节点
 @@||conn3.coloros.com^
 @@||conn4.coloros.com^
