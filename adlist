@@ -504,9 +504,9 @@
 !OPPO/真我手机天气系统下发配置域名
 @@||cloudconf-app-cn.heytapmobi.com^
 @@||obus-cn.dc.heytapmobi.com^
+!拦截埋点统计
 ||tobapplog.ctobsnssdk.com^
 @@||heytapmobi.com^
-||cl-data.ads.heytapmobi.com^
 @@||traffic-operation-cn.allawntech.com^
 @@||content-autofill.googleapis.com^
 @@||traffic-monitor-cn.allawntech.com^
@@ -517,6 +517,7 @@
 @@||api.cdo.oppomobile.com^
 @@||hm.baidu.com^
 !拦截OPPO广告
+||cl-data.ads.heytapmobi.com^
 ||push-ads-cn.heytapmobi.com^$important
 ||adx.ads.heytapmobi.com^$important
 !放行字节跳动官方核心验证域名，会影响抖音登录验证
