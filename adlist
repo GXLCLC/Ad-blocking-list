@@ -1023,3 +1023,9 @@
 @@||p5-ec.ecukwai.com^
 ! 字节跳动埋点
 ||moment.bytedance.com^
+! 阿里 CDN 静态资源分发域名
+||pss.alicdn.com^
+! 腾讯 TBS 浏览器内核服务，腾讯会议标记为必须域名
+||wup.imtt.qq.com^$important
+! Tailwind CSS 官方 CDN
+@@||cdn.tailwindcss.com^$important
