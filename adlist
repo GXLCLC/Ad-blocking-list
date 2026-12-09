@@ -431,8 +431,9 @@
 ||bj*.advlion.com^
 ! vivo 广告
 ||dsplog.vivo.com.cn^$important
-! 欢太科技有限公司广告推荐流
+! 欢太浏览器司广告推荐流
 ||ibrowser.feeds.heytapmobi.com^$important
+||ibrowser-feeds-cn.heytapmobi.com^
 !酷狗腾讯广告
 ||papi.kugou.com^
 ||au.qq.com^
