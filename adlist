@@ -637,8 +637,6 @@
 ||activity.10010.com^
 ! OPPO/欢太设备遥测日志上报（可屏蔽，保护隐私）
 ||obus-cn.dc.heytapmobi.com^$important
-! 欢太CPC广告素材域名 强制拦截
-||activity-cpc.heytapimage.com^$important
 ! 抖音直播FLV拉流（必须放行）
 @@||pull-flv-f1.douyincdn.com^
 @@||pull-flv-l1.douyincdn.com^
