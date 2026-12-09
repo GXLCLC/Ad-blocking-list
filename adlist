@@ -222,7 +222,7 @@
 ||rtwebcollects.kugou.com^
 # 精准拦截IP的广告POST请求
 ||120.233.106.249^$method=POST
-！欢太广告
+！OPPO欢太广告	JS
 ||dc-dragate-cn.heytapmobi.com^
 ||adsfs.heytapimage.com^
 @@||cdn.jsdelivr.net^
@@ -505,15 +505,15 @@
 @@||cloudconf-app-cn.heytapmobi.com^
 !拦截埋点统计
 ||tobapplog.ctobsnssdk.com^
-@@||heytapmobi.com^
 @@||traffic-operation-cn.allawntech.com^
 @@||content-autofill.googleapis.com^
 @@||traffic-monitor-cn.allawntech.com^
+! polyfill.io 前端JS兼容补丁CDN
 @@||polyfill.io^
 @@||heytapimage.com^
 @@||mobile.pipe.aria.microsoft.com^
 @@||mobile.events.data.microsoft.com^
-@@||api.cdo.oppomobile.com^
+@@||traffic-monitor-cn.allawntech.com^
 @@||hm.baidu.com^
 !拦截OPPO广告
 ||cl-data.ads.heytapmobi.com^
@@ -1023,6 +1023,13 @@
 ! 阿里 CDN 静态资源分发域名
 ||pss.alicdn.com^
 ! 腾讯 TBS 浏览器内核服务，腾讯会议标记为必须域名
-||wup.imtt.qq.com^$important
-! Tailwind CSS 官方 CDN
+@@||wup.imtt.qq.com^$important
+! Tailwind CSS 官方静态资源CDN
 @@||cdn.tailwindcss.com^$important
+！OPPO官方静态资源CDN域名包含官方天气的图标PNG
+@@||static-cpc.heytapimage.com^
+@@||dhfs.heytapimage.com^
+@@||activity-cpc.heytapimage.com^
+！OPPO官方遥测监控域名
+||ums-rum-cn.heytapimage.com^
+||ums-telemetry-cn.heytapmobi.com^
