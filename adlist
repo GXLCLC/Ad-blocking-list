@@ -394,8 +394,6 @@
 !放行B站弹幕交互域名、更新域名
 @@||broadcast.chat.bilibili.com^
 @@||dl.hdslb.com^
-!北京朝夕光年信息技术有限公司字节跳动旗下，广告数据统计 SDK、用户行为追踪域名
-||gpsdk.dailygn.com^
 !腾讯云直播视频域名放行
 @@||mlvbdc.live.tlivesource.com^
 @@||license.vod2.myqcloud.com^
@@ -1030,3 +1028,14 @@
 ！OPPO官方遥测监控域名
 ||ums-rum-cn.heytapimage.com^
 ||ums-telemetry-cn.heytapmobi.com^
+! Adobe Fonts 网页字体
+@@||use.typekit.net^
+! 中国移动终端设备信息上报域名
+||fxltsbl.com^$important
+! 中国联通设备管理上报，采集应用使用、流量统计
+||dm.wo.com.cn^$important
+! 中国联通设备管理上报，采集应用使用、流量统计
+||dm.wo.com.cn^$important
+! 中国电信包含宽带认证、业务、上报等多条子业务
+||vnet.cn^
+||tydevice.com^
