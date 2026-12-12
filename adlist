@@ -1039,3 +1039,11 @@
 ! 中国电信包含宽带认证、业务、上报等多条子业务
 ||vnet.cn^
 ||tydevice.com^
+! 阿里云CDN静态资源
+@@||pss.alicdn.com^$important
+@@||pns.alicdn.com^$important
+@@||tianshu.gtimg.cn^$important
+! 腾讯 InLong trace 链路追踪上报
+||trace.inlong.qq.com^
+! QQ音乐统计上报域名，播放行为、性能日志上报
+||stat.music.qq.com^
