@@ -56,8 +56,6 @@
 ||e.meituan.com^
 @@||tianyancha.com^
 ||ur.alipay.com^
-||render.alipay.com/p/s/i/?
-||render.alipay.com/p/
 ||adpub.alipay.com^
 ||adcloudpromo.antgroup.com^
 ||adops.alipay.com^
@@ -931,7 +929,6 @@
 ！阿里妈妈广告曝光、点击行为日志上报
 ||log.mmstat.com^
 ||ashort.alipay.com.cn^
-||render.alipay.com^
 ！淘宝移动端广告分发调度接口
 ||amdc.m.taobao.com^
 ！淘宝引导、开屏广告接口网关
